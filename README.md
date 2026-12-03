@@ -1,5 +1,3 @@
-<p align="center"><img src="./data-fingerprint.svg" alt="Data Fingerprint — From Data to Trusted Intelligence / Veriden Güvenilir Yapay Zekâya" width="900" /></p>
-
 # busesrkya | AI & Data Science
 
 [English](#english) · [Türkçe](#türkçe)
@@ -70,8 +68,43 @@ Projelerimde veri analizi, makine öğrenmesi ve yazılım geliştirmeyi bir ara
 
 ## Tech Stack / Teknolojiler
 
-![Python](https://img.shields.io/badge/Python-263C57?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-263C57?style=flat-square&logo=databricks&logoColor=white) ![Java](https://img.shields.io/badge/Java-263C57?style=flat-square&logo=openjdk&logoColor=white)
+<p align="center">
+  <img alt="Python, Java, PostgreSQL, FastAPI, scikit-learn, Docker, Git and GitHub" src="https://skillicons.dev/icons?i=py,java,postgres,fastapi,sklearn,docker,git,github&theme=dark&perline=8" width="530" />
+</p>
 
-![pandas](https://img.shields.io/badge/pandas-355C7D?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-355C7D?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-355C7D?style=flat-square&logo=scikitlearn&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-355C7D?style=flat-square&logo=plotly&logoColor=white)
+<p align="center">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-31648E?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
-![SQL Server](https://img.shields.io/badge/SQL%20Server-267A7A?style=flat-square&logo=microsoftsqlserver&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-267A7A?style=flat-square&logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-267A7A?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-267A7A?style=flat-square&logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-267A7A?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-267A7A?style=flat-square&logo=git&logoColor=white)
+### Focus Areas / Odak Alanlarım
+
+<p align="center">
+  <img alt="Machine Learning" src="https://img.shields.io/badge/Machine%20Learning-247F72?style=for-the-badge" />
+  <img alt="Deep Learning" src="https://img.shields.io/badge/Deep%20Learning-7657B5?style=for-the-badge" />
+  <img alt="NLP" src="https://img.shields.io/badge/NLP-2D74A4?style=for-the-badge" />
+  <img alt="Computer Vision" src="https://img.shields.io/badge/Computer%20Vision-C46C4E?style=for-the-badge" />
+</p>
+<p align="center">
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-7657B5?style=for-the-badge" />
+  <img alt="Multi-Agent AI" src="https://img.shields.io/badge/Multi--Agent%20AI-247F72?style=for-the-badge" />
+  <img alt="Data Analysis" src="https://img.shields.io/badge/Data%20Analysis-2D74A4?style=for-the-badge" />
+  <img alt="Data Reliability" src="https://img.shields.io/badge/Data%20Reliability-C46C4E?style=for-the-badge" />
+  <img alt="OCR" src="https://img.shields.io/badge/OCR-5E6A9C?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/buse-nur-sar%C4%B1kayaa/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
+## Contribution flow / Katkı Akışı
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph for busesrkya" src="./assets/pacman-contribution-graph.svg" width="900" />
+</picture>
