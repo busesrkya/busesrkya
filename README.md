@@ -1,3 +1,5 @@
+<p align="center"><img src="./data-fingerprint.svg" alt="Data Fingerprint — From Data to Trusted Intelligence / Veriden Güvenilir Yapay Zekâya" width="900" /></p>
+
 # busesrkya | AI & Data Science
 
 [English](#english) · [Türkçe](#türkçe)
