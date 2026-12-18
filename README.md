@@ -1,54 +1,40 @@
-# Buse Nur Sarıkaya | Software Development & AI
+<h1 align="center">Buse Nur Sarıkaya</h1>
+<p align="center"><strong>Software Development · Data Analysis · Artificial Intelligence</strong></p>
+<p align="center">Management Information Systems | İstanbul Nişantaşı University</p>
+<p align="center"><a href="https://www.linkedin.com/in/buse-nur-sar%C4%B1kayaa/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a> <a href="https://github.com/busesrkya?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-24292f?style=flat-square&logo=github&logoColor=white" /></a></p>
 
-**Management Information Systems · Software Development · Data Analysis · Artificial Intelligence**
-
-[English](#english) · [Türkçe](#türkçe) · [Tech stack / Teknolojiler](#tech-stack--teknolojiler)
-
----
+[English](#english) · [Türkçe](#türkçe) · [Projects / Projeler](#projects--projeler) · [Tech stack / Teknolojiler](#tech-stack--teknolojiler)
 
 ## English
 
-I'm a fourth-year Management Information Systems student at İstanbul Nişantaşı University. I enjoy working on projects that bring software development, data analysis and artificial intelligence together. My focus is on understanding a problem, designing a solution and turning it into an application that can be tested and used.
-
-### Featured projects
-
-| Project | Description | Technologies |
-| --- | --- | --- |
-| **[ClaimTrace AI](https://github.com/busesrkya/ClaimTraceAI)** | Offline MVP for tracing digital claims, examining evidence and analyzing changes in meaning. | Python · NLP · Deep Learning · FastAPI |
-| **[PrivacyLens AI](https://github.com/busesrkya/PrivacyLens-AI-Yapay-Zek-Destekli-G-rsel-Mahremiyet-Koruma-Sistemi)** | Local image analysis prototype for detecting and redacting potentially sensitive information. Project description available; source not yet published. | Python · YOLO · OpenCV · FastAPI |
-| **[Data Reliability Fingerprint](https://github.com/busesrkya/Veri-Guvenilirligi-Parmak-Izi)** | Six-dimension reliability analysis of 36,216 synthetic sensor records across machines, shifts and time. | Python · SQL Server · scikit-learn · Streamlit |
-| **[Automated Data Quality & Profiling](https://github.com/busesrkya/Otomatik-Veri-Kalitesi-ve-Profilleme-Sistemi)** | Data profiling, rule-based quality checks, historical comparisons and an interactive dashboard. | Python · SQL Server · pandas · Streamlit |
-| **[Job Match Analyzer](https://github.com/busesrkya/Akilli-Is-Ilani-ve-CV-Eslestirme-Platformu)** | Compares technical skills in resumes with job requirements and reports matched, missing and additional skills. | Python · FastAPI · PostgreSQL · Docker |
-
-### Other portfolio projects
-
-- **MindLimit AI:** Digital well-being assistant prototype supporting screen-time management, focus sessions and usage limits.
-- **KÖPRÜ-AI:** Explainable social media content ranking prototype. **94/100** at the TEKNOFEST 2026 NSosyal Innovation Competition.
-- **Mental Health in Tech:** Statistical analysis and reporting on 1,259 survey records using R.
-
----
+I'm a fourth-year Management Information Systems student. My projects combine application development, data analysis and AI. I enjoy taking a problem from its definition to a working, testable solution and making the results easy to understand.
 
 ## Türkçe
 
-İstanbul Nişantaşı Üniversitesi Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim. Yazılım geliştirme, veri analizi ve yapay zekâ alanlarında uygulamalı çalışmalar yürütüyorum. Bir problemi anlamaya, uygun teknolojilerle çözüm tasarlamaya ve bu çözümü işlevsel, test edilebilir bir uygulamaya dönüştürmeye odaklanıyorum.
+Yönetim Bilişim Sistemleri 4. sınıf öğrencisiyim. Yazılım geliştirme, veri analizi ve yapay zekâyı bir araya getiren uygulamalar üzerinde çalışıyorum. Bir problemi anlamaktan başlayarak çözümü tasarlamayı, geliştirmeyi ve sonuçları anlaşılır biçimde sunmayı önemsiyorum.
 
-### Öne çıkan projelerim
+## Projects / Projeler
 
-| Proje | Açıklama | Teknolojiler |
-| --- | --- | --- |
-| **[ClaimTrace AI](https://github.com/busesrkya/ClaimTraceAI)** | Dijital iddiaların kaynaklarını, karşıt kanıtlarını ve anlam değişimlerini inceleyen çevrimdışı yapay zekâ prototipi. | Python · NLP · Deep Learning · FastAPI |
-| **[PrivacyLens AI](https://github.com/busesrkya/PrivacyLens-AI-Yapay-Zek-Destekli-G-rsel-Mahremiyet-Koruma-Sistemi)** | Görsellerdeki hassas bilgileri yerel olarak tespit edip gizlemeye yönelik prototip. Proje tanıtımı mevcut; kaynak kod henüz yayımlanmadı. | Python · YOLO · OpenCV · FastAPI |
-| **[Veri Güvenilirliği Parmak İzi](https://github.com/busesrkya/Veri-Guvenilirligi-Parmak-Izi)** | 36.216 sentetik sensör kaydını altı ölçütle, makine, vardiya ve zaman bazında inceleyen analiz sistemi. | Python · SQL Server · scikit-learn · Streamlit |
-| **[Otomatik Veri Kalitesi ve Profilleme](https://github.com/busesrkya/Otomatik-Veri-Kalitesi-ve-Profilleme-Sistemi)** | Eksik, hatalı, tekrarlanan ve potansiyel aykırı kayıtları tespit ederek geçmiş analizlerle karşılaştıran raporlama sistemi. | Python · SQL Server · pandas · Streamlit |
-| **[Akıllı İş İlanı ve CV Eşleştirme](https://github.com/busesrkya/Akilli-Is-Ilani-ve-CV-Eslestirme-Platformu)** | CV ve iş ilanı metinlerindeki teknik yetkinlikleri karşılaştıran, eşleşen ve eksik becerileri raporlayan uygulama. | Python · FastAPI · PostgreSQL · Docker |
+<table>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/busesrkya/ClaimTraceAI">ClaimTrace AI</a></h3><p><strong>Natural Language Processing · Evidence analysis</strong></p><p>Dijital iddiaların kaynaklarını, karşıt kanıtlarını ve anlam değişimlerini inceleyen çevrimdışı prototip.</p><p><em>An offline prototype for tracing claims, evaluating evidence and examining changes in meaning.</em></p><p><code>Python · NLP · FastAPI</code></p><a href="https://github.com/busesrkya/ClaimTraceAI#iddiadan-rapora--from-claim-to-evidence">README &amp; diagram →</a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/busesrkya/PrivacyLens-AI-Yapay-Zek-Destekli-G-rsel-Mahremiyet-Koruma-Sistemi">PrivacyLens AI</a></h3><p><strong>Computer Vision · Privacy</strong></p><p>Görüntülerdeki hassas bölgelerin yerel olarak tespit edilmesi ve gizlenmesi için geliştirilmiş prototip. Depoda proje tanıtımı bulunuyor.</p><p><em>A local image analysis and redaction prototype. The repository currently documents the project.</em></p><p><code>YOLO · OpenCV · FastAPI</code></p><a href="https://github.com/busesrkya/PrivacyLens-AI-Yapay-Zek-Destekli-G-rsel-Mahremiyet-Koruma-Sistemi#görsel-analiz-ve-maskeleme--visual-analysis-and-redaction">README &amp; diagram →</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/busesrkya/Veri-Guvenilirligi-Parmak-Izi">Data Reliability Fingerprint</a></h3><p><strong>Data analysis · Reliability</strong></p><p>36.216 sentetik sensör kaydını altı farklı ölçütle inceler; makine, vardiya ve zaman bazında raporlar.</p><p><em>Six reliability dimensions, applied to 36,216 synthetic sensor records across operational contexts and time.</em></p><p><code>Python · SQL Server · Streamlit</code></p><a href="https://github.com/busesrkya/Veri-Guvenilirligi-Parmak-Izi#altı-ölçüt-tek-profil--six-dimensions-one-profile">README &amp; diagram →</a></td>
+<td width="50%" valign="top"><h3><a href="https://github.com/busesrkya/Akilli-Is-Ilani-ve-CV-Eslestirme-Platformu">Job Match Analyzer</a></h3><p><strong>Backend · REST API</strong></p><p>CV ve iş ilanı metinlerinden teknik becerileri çıkarır, eşleşen ve eksik yetkinlikleri raporlar.</p><p><em>Extracts and compares technical skills from CVs and job postings using an explainable rule-based approach.</em></p><p><code>FastAPI · PostgreSQL · Docker</code></p><a href="https://github.com/busesrkya/Akilli-Is-Ilani-ve-CV-Eslestirme-Platformu#nasıl-çalışır--how-it-works">README &amp; diagram →</a></td>
+</tr>
+<tr><td colspan="2"><h3><a href="https://github.com/busesrkya/Otomatik-Veri-Kalitesi-ve-Profilleme-Sistemi">Automated Data Quality &amp; Profiling</a></h3><p><strong>Data engineering · SQL reporting</strong></p><p>Eksik, geçersiz, tekrarlanan ve potansiyel aykırı kayıtları tespit eden; verinin kalite skorunu ve analiz geçmişini sunan uygulama.</p><p><em>Profiles datasets, identifies data quality issues and compares historical results through a Streamlit dashboard.</em></p><p><code>Python · SQL Server · pandas · Streamlit</code></p><p align="center"><a href="https://github.com/busesrkya/Otomatik-Veri-Kalitesi-ve-Profilleme-Sistemi#ekran-görüntüleri--screenshots"><img alt="Actual CSV data quality dashboard" src="https://github.com/busesrkya/Otomatik-Veri-Kalitesi-ve-Profilleme-Sistemi/raw/main/docs/screenshots/dashboard-csv-analysis.png" width="650" /></a></p><p align="center"><em>Gerçek proje ekranı / Actual project dashboard</em></p><a href="https://github.com/busesrkya/Otomatik-Veri-Kalitesi-ve-Profilleme-Sistemi#analiz-akışı--analysis-workflow">README &amp; diagram →</a></td></tr>
+</table>
 
-### Diğer projelerim
+<details>
+<summary>Other portfolio work / Diğer portföy çalışmalarım</summary>
 
-- **MindLimit AI:** Ekran süresi, kullanım limitleri ve odaklanma oturumlarına yönelik dijital iyi oluş asistanı prototipi.
-- **KÖPRÜ-AI:** Sosyal medya içeriklerini yapıcılık, uygunluk ve kutuplaştırıcı dil riskine göre sıralayan açıklanabilir prototip. **TEKNOFEST 2026 NSosyal İnovasyon Yarışması: 94/100.**
-- **Mental Health in Tech:** 1.259 anket kaydı üzerinde R ile istatistiksel analiz ve raporlama.
+- **MindLimit AI:** Ekran süresi ve odaklanma oturumlarını yönetmeye yönelik dijital iyi oluş asistanı prototipi. / Digital well-being assistant prototype.
+- **KÖPRÜ-AI:** Açıklanabilir sosyal medya içerik sıralama prototipi. / Explainable social media content ranking prototype. **TEKNOFEST 2026 NSosyal İnovasyon Yarışması: 94/100.**
+- **Mental Health in Tech:** R ile 1.259 anket kaydının istatistiksel analizi. / Statistical analysis of 1,259 survey records using R.
 
----
+</details>
 
 ## Tech Stack / Teknolojiler
 
